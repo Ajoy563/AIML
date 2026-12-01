@@ -1,0 +1,7 @@
+Cyberbullying on social media has become a significant concern due to the increasing use of
+online communication platforms. Previous research has explored automatic detection of
+cyberbullying using Machine Learning (ML), Natural Language Processing (NLP), and Deep
+Learning techniques. The objective of these systems is to distinguish bullying-related textual
+content from non-bullying content by analyzing the characteristics and context of social
+media posts. The reviewed studies demonstrate that cyberbullying detection can be
+approached using textual, semantic, syntactic, sentiment, and social features.
